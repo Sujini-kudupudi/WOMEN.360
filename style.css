@@ -1,0 +1,42 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f3e5f5;
+  text-align: center;
+}
+
+header {
+  background: purple;
+  color: white;
+  padding: 20px;
+}
+
+section {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+button {
+  padding: 8px 15px;
+  background: purple;
+  color: white;
+  border: none;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+.auth-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.auth-box {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+}

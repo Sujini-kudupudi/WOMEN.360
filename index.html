@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>WOMEN.360</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body onload="checkLogin()">
+<body onload="checkLogin()">
+
+<header>
+  <h1>WOMEN.360</h1>
+  <p>Holistic empowerment — wellness, career & mentorship</p>
+  <button onclick="logout()">Logout</button>
+</header>
+
+<section>
+  <h2>Quick Mood Check</h2>
+  <div class="mood">
+    <span onclick="setMood('😊')">😊</span>
+    <span onclick="setMood('🙂')">🙂</span>
+    <span onclick="setMood('😓')">😓</span>
+    <span onclick="setMood('😔')">😔</span>
+  </div>
+  <p id="moodResult">No mood selected yet.</p>
+</section>
+
+<section>
+  <h2>Daily Goals</h2>
+  <input type="text" id="goalInput" placeholder="Add a goal">
+  <button onclick="addGoal()">Add</button>
+  <ul id="goalList"></ul>
+</section>
+
+<section>
+  <h2>Breathing Exercise (4-7-8)</h2>
+  <button onclick="startBreathing()">Start Breathing</button>
+  <p id="breathingStatus">Not running</p>
+</section>
+
+<section>
+  <h2>Journaling Prompt</h2>
+  <textarea id="journalEntry" placeholder="Write something positive today"></textarea>
+  <button onclick="saveJournal()">Save Entry</button>
+  <div id="journalList"></div>
+</section>
+
+<section>
+  <h2>Contact & Feedback</h2>
+  <input type="text" placeholder="Your name">
+  <input type="email" placeholder="Email">
+  <textarea placeholder="Your message"></textarea>
+  <button onclick="alert('Message sent 💜')">Send</button>
+</section>
+
+<script src="js/auth.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
